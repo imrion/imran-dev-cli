@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "imran-dev"
+version = "0.1.0"
+description = "Generate a Django + React project from a personal starter template"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+imran-dev = "imran_dev.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/imran_dev"]
